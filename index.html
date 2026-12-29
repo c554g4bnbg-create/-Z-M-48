@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>İZİM48 — Karbon Ayak İzi Hesaplayıcı | Köyceğiz Anadolu Lisesi</title>
+  <title>İZİM48 — Karbon Ayak İzi Hesaplayıcı | TÜBİTAK Araştırma Projesi</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
@@ -136,7 +136,7 @@
           <div class="text-xl font-black tracking-tight bg-gradient-to-r from-emerald-700 via-teal-700 to-sky-700 bg-clip-text text-transparent leading-none">
             İZİM48
           </div>
-          <div class="text-xs font-medium text-slate-600 mt-0.5">Köyceğiz Anadolu Lisesi • TÜBİTAK Projesi</div>
+          <div class="text-xs font-medium text-slate-600 mt-0.5">TÜBİTAK 2204-A Araştırma Projesi</div>
         </div>
       </div>
       <div class="flex items-center gap-2">
@@ -156,7 +156,7 @@
           <div class="relative z-10 max-w-2xl">
             <div class="inline-flex items-center gap-2 bg-white/20 backdrop-blur px-3.5 py-1.5 rounded-full text-xs font-semibold mb-4">
               <span>🌍</span>
-              <span>KÖYCEĞİZ ANADOLU LİSESİ ADINA</span>
+              <span>TÜBİTAK 2204-A ARAŞTIRMA PROJESİ</span>
             </div>
             <h1 class="text-4xl sm:text-5xl font-black tracking-tight leading-tight">
               İZİM48
@@ -169,19 +169,19 @@
 
         <!-- Content Body -->
         <div class="p-6 sm:p-10 space-y-7">
-          <!-- Students Credit Card -->
+          <!-- Anonymous Project Info Card -->
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-gradient-to-r from-amber-50 via-emerald-50 to-sky-50 border border-emerald-200/70 rounded-2xl p-5">
             <div class="flex items-start gap-3.5">
-              <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-amber-400 to-orange-500 text-white flex items-center justify-center text-xl shrink-0 shadow-md">
-                🎓
+              <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-emerald-500 to-teal-600 text-white flex items-center justify-center text-xl shrink-0 shadow-md">
+                🌱
               </div>
               <div>
-                <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">Proje Araştırmacıları</div>
+                <div class="text-xs font-bold uppercase tracking-wider text-emerald-700">Anonim Ölçüm Platformu</div>
                 <div class="text-sm sm:text-base font-bold text-slate-900 mt-0.5">
-                  Fatmanur Müzeyyen AYHAN &nbsp;•&nbsp; Selver Selin CEYLAN
+                  Kişisel bilgi toplamadan yalnızca katılımcı grubuna göre analiz yapılır
                 </div>
                 <div class="text-xs text-slate-600 mt-0.5">
-                  Köyceğiz Anadolu Lisesi (Muğla) — Harezmi Projesinden TÜBİTAK'a Geliştirilmiştir
+                  Harezmi Eğitim Modeli'nden ilham alınarak TÜBİTAK için geliştirilmiştir
                 </div>
               </div>
             </div>
@@ -232,34 +232,40 @@
             </div>
           </div>
 
-          <!-- Name Input Form -->
+          <!-- Participant Group Selection Form (Anonymous / Blind Review) -->
           <form id="startForm" class="bg-slate-50 border border-slate-200 rounded-2xl p-5 sm:p-6 space-y-4">
             <div>
-              <label for="userNameInput" class="block text-sm font-bold text-slate-800 mb-2">
-                Testi başlatmak için adınızı ve soyadınızı girin:
-              </label>
-              <div class="flex flex-col sm:flex-row gap-3">
-                <input
-                  id="userNameInput"
-                  type="text"
-                  maxlength="60"
-                  placeholder="Örn: Ahmet Yılmaz"
-                  autocomplete="name"
-                  class="flex-1 rounded-xl border-2 border-slate-200 bg-white px-4 py-3 text-base font-medium text-slate-900 placeholder:text-slate-400 focus:outline-none focus:border-emerald-500 focus:ring-4 focus:ring-emerald-500/15 transition"
-                />
-                <button
-                  type="submit"
-                  class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-bold px-7 py-3.5 text-base shadow-lg shadow-emerald-600/25 transition active:scale-[0.98] whitespace-nowrap"
-                >
-                  <span>Teste Başla</span>
-                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+              <div class="block text-sm font-bold text-slate-800 mb-3">
+                Katılımcı grubunuzu seçin:
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-4" id="groupButtons">
+                <button type="button" data-group="Öğrenci" class="group-btn rounded-2xl border-2 border-slate-200 bg-white px-4 py-4 text-center font-bold text-slate-800 hover:border-sky-400 hover:bg-sky-50 transition">
+                  <div class="text-2xl mb-1">🎒</div>
+                  <div>Öğrenci</div>
+                </button>
+                <button type="button" data-group="Öğretmen" class="group-btn rounded-2xl border-2 border-slate-200 bg-white px-4 py-4 text-center font-bold text-slate-800 hover:border-emerald-400 hover:bg-emerald-50 transition">
+                  <div class="text-2xl mb-1">📚</div>
+                  <div>Öğretmen</div>
+                </button>
+                <button type="button" data-group="Okul Personeli" class="group-btn rounded-2xl border-2 border-slate-200 bg-white px-4 py-4 text-center font-bold text-slate-800 hover:border-amber-400 hover:bg-amber-50 transition">
+                  <div class="text-2xl mb-1">🏫</div>
+                  <div>Okul Personeli</div>
                 </button>
               </div>
-              <p id="nameError" class="text-xs font-semibold text-rose-600 mt-2 hidden">
-                Lütfen devam etmek için adınızı yazın.
+              <p id="groupError" class="text-xs font-semibold text-rose-600 mb-3 hidden">
+                Lütfen devam etmek için katılımcı grubunuzu seçin.
               </p>
+              <button
+                type="submit"
+                class="w-full inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 hover:from-emerald-700 hover:to-teal-600 text-white font-bold px-7 py-3.5 text-base shadow-lg shadow-emerald-600/25 transition active:scale-[0.98] whitespace-nowrap"
+              >
+                <span>Teste Başla</span>
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"/></svg>
+              </button>
             </div>
-            <div class="flex flex-wrap items-center gap-4 text-xs text-slate-500">
+            <div class="flex flex-wrap items-center justify-center gap-4 text-xs text-slate-500">
+              <span>🔒 İsim/soyisim toplanmaz</span>
+              <span>•</span>
               <span>⚡ Her yanıttan sonra otomatik sonraki soruya geçer</span>
               <span>•</span>
               <span>⏱️ Yaklaşık 3–4 dakika sürer</span>
@@ -347,7 +353,7 @@
               ● Hesaplanıyor
             </span>
             <h2 class="text-2xl sm:text-3xl font-black text-slate-900">
-              <span id="resultUserName">Katılımcı</span>, yıllık karbon ayak izin hazır!
+              <span id="resultUserName">Katılımcı</span> sonucu hazır!
             </h2>
             <p id="resultSummaryLine" class="text-slate-600 text-sm sm:text-base mt-1.5 leading-relaxed"></p>
           </div>
@@ -389,81 +395,55 @@
             </div>
           </div>
 
-          <!-- Benchmarks Row -->
-          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-7">
+          <!-- Benchmarks & TÜBİTAK Ecological Equivalents Row -->
+          <div class="grid grid-cols-2 lg:grid-cols-5 gap-3 mt-7">
+            <div class="rounded-2xl bg-emerald-50 border border-emerald-200 p-4 text-center">
+              <div class="text-[11px] font-bold text-emerald-700">Sürdürülebilirlik Skoru</div>
+              <div class="text-xl font-black text-emerald-900 mt-0.5"><span id="overallScoreNum">—</span><span class="text-xs font-bold">/100</span></div>
+              <div class="text-[11px] text-emerald-700 mt-0.5">100 = En düşük salınım</div>
+            </div>
+            <div class="rounded-2xl bg-teal-50 border border-teal-200 p-4 text-center">
+              <div class="text-[11px] font-bold text-teal-700">Yıllık Ağaç Telafisi</div>
+              <div class="text-xl font-black text-teal-900 mt-0.5"><span id="treeOffsetNum">—</span> <span class="text-xs font-bold">ağaç</span></div>
+              <div class="text-[11px] text-teal-700 mt-0.5">~22 kg CO₂/ağaç/yıl</div>
+            </div>
             <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-center">
-              <div class="text-xs font-semibold text-slate-500">Dünya CO₂ Ortalaması</div>
+              <div class="text-[11px] font-semibold text-slate-500">Dünya CO₂ (2024)</div>
               <div class="text-xl font-black text-slate-900 mt-0.5">4,74 ton</div>
               <div class="text-[11px] text-slate-500 mt-0.5" id="compareWorld">—</div>
             </div>
             <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-center">
-              <div class="text-xs font-semibold text-slate-500">Türkiye CO₂ Ortalaması</div>
+              <div class="text-[11px] font-semibold text-slate-500">Türkiye CO₂ (2024)</div>
               <div class="text-xl font-black text-slate-900 mt-0.5">5,35 ton</div>
               <div class="text-[11px] text-slate-500 mt-0.5" id="compareTrCo2">—</div>
             </div>
-            <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-center">
-              <div class="text-xs font-semibold text-slate-500">Türkiye Sera Gazı (TÜİK 2024)</div>
+            <div class="rounded-2xl bg-slate-50 border border-slate-200 p-4 text-center col-span-2 lg:col-span-1">
+              <div class="text-[11px] font-semibold text-slate-500">TÜİK Sera Gazı (2024)</div>
               <div class="text-xl font-black text-slate-900 mt-0.5">6,80 ton</div>
               <div class="text-[11px] text-slate-500 mt-0.5" id="compareTrGhg">—</div>
             </div>
           </div>
 
-          <!-- Action Buttons (Email + Copy + Print + Restart) -->
+          <!-- Action Box: Automatic Send Only (Anonymous / Blind Review) -->
           <div class="mt-7 bg-gradient-to-r from-emerald-50 via-teal-50 to-sky-50 border border-emerald-200 rounded-2xl p-5 no-print">
-            <div class="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+            <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-between gap-4">
               <div>
                 <div class="text-sm font-extrabold text-slate-900 flex items-center gap-2">
-                  <span>📧</span>
-                  <span>Sonucu Proje Ekibine Gönder</span>
+                  <span>📊</span>
+                  <span>Sonucu Veri Tablosuna Gönder</span>
                 </div>
                 <p class="text-xs text-slate-600 mt-1">
-                  Tek tıkla sonucu doğrudan <strong>karbonayakizim48@gmail.com</strong> kutusuna ve proje veri tablosuna kaydedin (veya Gmail ile açın).
+                  Kişisel bilgi içermez; yalnızca seçtiğiniz katılımcı grubu ve yıllık karbon ayak izi değerleri otomatik kaydedilir.
                 </p>
               </div>
-              <div class="flex flex-wrap gap-2.5 shrink-0">
-                <button
-                  id="autoSendBtn"
-                  type="button"
-                  class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-5 py-3 text-sm shadow-lg shadow-emerald-600/25 transition active:scale-[0.98]"
-                >
-                  <span>🚀</span>
-                  <span>Sonucu Otomatik Gönder</span>
-                </button>
-                <a
-                  id="sendEmailBtn"
-                  href="https://mail.google.com/mail/?view=cm&fs=1&to=karbonayakizim48@gmail.com"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-2 rounded-xl bg-white border border-emerald-300 hover:bg-emerald-50 text-emerald-800 font-bold px-4 py-3 text-sm shadow-sm transition"
-                >
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75"/></svg>
-                  <span>Gmail ile Gönder</span>
-                </a>
-                <a
-                  id="mailtoFallbackBtn"
-                  href="mailto:karbonayakizim48@gmail.com"
-                  class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-50 border border-sky-200 hover:bg-sky-100 text-sky-800 font-bold px-4 py-3 text-sm shadow-sm transition"
-                >
-                  <span>✉️</span>
-                  <span>Mail Uygulaması</span>
-                </a>
-                <button
-                  id="copyResultBtn"
-                  type="button"
-                  class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold px-4 py-3 text-sm shadow-sm transition"
-                >
-                  <span>📋</span>
-                  <span>Kopyala</span>
-                </button>
-                <button
-                  id="printBtn"
-                  type="button"
-                  class="inline-flex items-center justify-center gap-1.5 rounded-xl bg-white border border-slate-200 hover:bg-slate-50 text-slate-700 font-bold px-4 py-3 text-sm shadow-sm transition"
-                >
-                  <span>🖨️</span>
-                  <span>Yazdır</span>
-                </button>
-              </div>
+              <button
+                id="autoSendBtn"
+                type="button"
+                class="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-700 hover:to-teal-700 text-white font-bold px-6 py-3.5 text-sm shadow-lg shadow-emerald-600/25 transition active:scale-[0.98] shrink-0"
+              >
+                <span>🚀</span>
+                <span>Sonucu Otomatik Gönder</span>
+              </button>
             </div>
             <div id="autoSendStatus" class="hidden mt-3 text-xs font-semibold rounded-xl px-4 py-2.5"></div>
           </div>
@@ -481,11 +461,17 @@
         </div>
 
         <div class="lg:col-span-5 bg-white/90 backdrop-blur-xl rounded-3xl shadow-xl border border-white p-6 flex flex-col">
-          <h3 class="text-lg font-extrabold text-slate-900 mb-3">Yüzdelik Pay Grafiği</h3>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <h3 class="text-lg font-extrabold text-slate-900" id="chartHeading">Yüzdelik Pay</h3>
+            <div class="inline-flex rounded-xl bg-slate-100 p-1 text-xs font-bold">
+              <button id="chartTabDoughnut" type="button" class="px-2.5 py-1 rounded-lg bg-white text-slate-900 shadow-sm transition">%</button>
+              <button id="chartTabRadar" type="button" class="px-2.5 py-1 rounded-lg text-slate-500 hover:text-slate-800 transition">Skor</button>
+            </div>
+          </div>
           <div class="relative h-72 flex-1">
             <canvas id="breakdownChart"></canvas>
           </div>
-          <p class="text-xs text-slate-500 text-center mt-3">
+          <p id="chartCaption" class="text-xs text-slate-500 text-center mt-3">
             Her dilim toplam yıllık CO₂e salınımınızın ilgili öncüldeki yüzdelik payını gösterir.
           </p>
         </div>
@@ -515,50 +501,59 @@
         <div id="recommendationsGrid" class="grid grid-cols-1 md:grid-cols-3 gap-4"></div>
       </div>
 
+      <!-- TÜBİTAK Methodology & Emission Factors -->
+      <details class="bg-white/85 backdrop-blur-xl rounded-3xl shadow-lg border border-white overflow-hidden">
+        <summary class="cursor-pointer px-6 py-4 font-extrabold text-slate-900 text-sm sm:text-base flex items-center justify-between hover:bg-emerald-50/50 transition">
+          <span class="flex items-center gap-2"><span>🔬</span><span>Bilimsel Metodoloji ve Kullanılan Emisyon Faktörleri (TÜBİTAK Jürisi İçin)</span></span>
+          <span class="text-xs font-bold text-emerald-700 bg-emerald-100 px-2.5 py-1 rounded-full">Aç / Kapat</span>
+        </summary>
+        <div class="px-6 pb-6 pt-2 text-xs sm:text-sm text-slate-600 space-y-3 border-t border-slate-100">
+          <p>
+            <strong>Hesaplama Modeli:</strong> Her katılımcının 5 öncül (ulaşım, enerji, beslenme, tüketim/atık, su/dijital) altındaki 20 seçimi yıllık <strong>kg CO₂e</strong> değerine dönüştürülüp toplanır. Sürdürülebilirlik skoru (0–100), her kategorideki olası minimum ve maksimum emisyon aralığına göre doğrusal olarak normalize edilir: <code>Skor = 100 × (Maks − Değer) / (Maks − Min)</code>.
+          </p>
+          <div class="overflow-x-auto">
+            <table class="w-full text-left border-collapse text-xs">
+              <thead>
+                <tr class="border-b border-slate-200 text-slate-800">
+                  <th class="py-2 pr-3 font-bold">Parametre</th>
+                  <th class="py-2 pr-3 font-bold">Değer / Birim</th>
+                  <th class="py-2 font-bold">Kaynak</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-slate-100">
+                <tr><td class="py-2 pr-3">Türkiye kişi başı sera gazı</td><td class="py-2 pr-3">6,80 ton CO₂e/yıl</td><td class="py-2">TÜİK (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Türkiye kişi başı CO₂</td><td class="py-2 pr-3">5,35 ton CO₂/yıl</td><td class="py-2">Our World in Data (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Dünya kişi başı CO₂</td><td class="py-2 pr-3">4,74 ton CO₂/yıl</td><td class="py-2">Global Carbon Budget (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Türkiye elektrik şebeke faktörü</td><td class="py-2 pr-3">0,469 kg CO₂e/kWh</td><td class="py-2">ETKB EVÇED (2023)</td></tr>
+                <tr><td class="py-2 pr-3">Benzinli / dizel araç</td><td class="py-2 pr-3">0,1645 / 0,1698 kg CO₂e/km</td><td class="py-2">DEFRA (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Yerel otobüs (yolcu başı)</td><td class="py-2 pr-3">0,1085 kg CO₂e/km</td><td class="py-2">DEFRA (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Uçuş (RF dahil)</td><td class="py-2 pr-3">0,1758 kg CO₂e/yolcu-km (~141 kg/sa)</td><td class="py-2">DEFRA (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Doğalgaz</td><td class="py-2 pr-3">2,045 kg CO₂e/m³</td><td class="py-2">DEFRA (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Belediye atığı (Türkiye)</td><td class="py-2 pr-3">1,09 kg/kişi/gün</td><td class="py-2">TÜİK (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Depolama / geri dönüşüm atık</td><td class="py-2 pr-3">497,04 / 6,41 kg CO₂e/ton</td><td class="py-2">DEFRA (2024)</td></tr>
+                <tr><td class="py-2 pr-3">Beslenme profilleri (vegan→etçil)</td><td class="py-2 pr-3">2,89 – 7,19 kg CO₂e/gün</td><td class="py-2">Scarborough ve ark.</td></tr>
+                <tr><td class="py-2 pr-3">Olgun ağaç yıllık CO₂ tutumu</td><td class="py-2 pr-3">~22 kg CO₂/ağaç/yıl (tahmini)</td><td class="py-2">Genel ekolojik yaklaşım</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="text-[11px] text-slate-500">
+            Not: Bireysel anket yanıtları tüketim bazlı tahmindir; ülke ortalamaları sanayi ve enerji üretimini de kapsayan toplam envanter verileridir.
+          </p>
+        </div>
+      </details>
+
       <!-- Footer -->
       <footer class="text-center text-xs text-slate-600 pb-6 space-y-1">
-        <div class="font-bold text-slate-700">İZİM48 — Köyceğiz Anadolu Lisesi TÜBİTAK Projesi</div>
-        <div>Fatmanur Müzeyyen AYHAN • Selver Selin CEYLAN &nbsp;|&nbsp; Referans: TÜİK (2024), Our World in Data (2024), ETKB</div>
+        <div class="font-bold text-slate-700">İZİM48 — TÜBİTAK 2204-A Araştırma Projesi</div>
+        <div>Referans: TÜİK (2024), Our World in Data (2024), ETKB EVÇED (2023), DEFRA (2024), Scarborough ve ark. (2014)</div>
       </footer>
     </section>
 
   </div>
 
-  <!-- Email Modal / Helper -->
-  <div id="emailModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/50 backdrop-blur-sm p-4 no-print">
-    <div class="bg-white rounded-3xl shadow-2xl max-w-lg w-full overflow-hidden fade-in border border-slate-100">
-      <div class="bg-gradient-to-r from-emerald-600 to-teal-500 px-6 py-4 text-white flex items-center justify-between">
-        <div>
-          <h4 class="font-extrabold text-base">Sonucu E-posta ile Gönder</h4>
-          <p class="text-xs text-emerald-50">Alıcı: karbonayakizim48@gmail.com</p>
-        </div>
-        <button id="closeEmailModal" type="button" class="w-8 h-8 rounded-full bg-white/20 hover:bg-white/30 flex items-center justify-center font-bold text-sm transition">✕</button>
-      </div>
-      <div class="p-6 space-y-4">
-        <p class="text-xs text-slate-600 leading-relaxed">
-          Tarayıcı pencereniz otomatik açılmadıysa aşağıdaki seçeneklerden biriyle sonucu doğrudan gönderebilirsiniz:
-        </p>
-        <div class="flex flex-wrap gap-2">
-          <a id="modalGmailLink" href="https://mail.google.com/mail/?view=cm&fs=1&to=karbonayakizim48@gmail.com" target="_blank" rel="noopener noreferrer" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold px-4 py-2.5 text-sm transition">
-            <span>📧</span><span>Gmail'de Aç</span>
-          </a>
-          <a id="modalMailtoLink" href="mailto:karbonayakizim48@gmail.com" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-xl bg-sky-600 hover:bg-sky-700 text-white font-bold px-4 py-2.5 text-sm transition">
-            <span>✉️</span><span>Mail Uygulaması</span>
-          </a>
-        </div>
-        <div>
-          <div class="flex items-center justify-between mb-1.5">
-            <label class="text-xs font-bold text-slate-700">Hazır Mesaj İçeriği</label>
-            <button id="modalCopyBtn" type="button" class="text-xs font-bold text-emerald-700 hover:text-emerald-800 underline">Metni Kopyala</button>
-          </div>
-          <textarea id="modalEmailText" readonly rows="7" class="w-full rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs text-slate-700 font-mono focus:outline-none"></textarea>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <script>
-    const TARGET_EMAIL = 'karbonayakizim48@gmail.com';
+    const TARGET_EMAIL = '';
+    // Google Apps Script Web App URL'nizi aşağıdaki tırnakların içine yapıştırın (ör: "https://script.google.com/macros/s/AKfycb.../exec")
     const WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbxxZEYJqZnKyLMFb6y2U7XqAeJTvcKlS_bmpDqfuspS-zbZlGmDMHWQYzjFyre01TWs/exec';
 
     const CATEGORIES = [
@@ -640,239 +635,239 @@
     ];
 
     const QUESTIONS = [
-      // 1. ULAŞIM (4 soru)
+      // 1. ULAŞIM VE MOBİLİTE (4 soru)
       {
         category: 'ulasim',
-        q: 'Okula veya işe giderken günlük olarak en sık hangi ulaşım yöntemini kullanıyorsunuz?',
+        q: 'Okula/işe günlük gidiş-dönüş (ortalama 10–15 km) en sık hangi ulaşım aracını kullanırsınız?',
         options: [
-          { label: 'Yürüyüş veya bisiklet', sub: 'Sıfır doğrudan salınım', kg: 0 },
-          { label: 'Toplu taşıma (otobüs / minibüs / tren)', sub: 'Paylaşımlı yolculuk', kg: 320 },
-          { label: 'Elektrikli veya hibrit araç', sub: 'Düşük yakıt salınımı', kg: 480 },
-          { label: 'Benzinli / dizel özel araç (tek kişi)', sub: 'Yüksek bireysel salınım', kg: 1150 }
+          { label: 'Yürüyüş veya bisiklet (0 kg CO₂e/km)', sub: 'Doğrudan emisyon yok', kg: 0, factor: 'DEFRA: 0 kg/km' },
+          { label: 'Toplu taşıma (otobüs / dolmuş / tren)', sub: 'Paylaşımlı yolcu başı düşük iz', kg: 320, factor: 'DEFRA: 0,108 kg/yolcu-km' },
+          { label: 'Elektrikli veya hibrit binek araç', sub: 'Şebeke elektriği bazlı düşük salınım', kg: 480, factor: 'ETKB/Karma oran bazlı' },
+          { label: 'Benzinli/dizel özel araç (tek kişi)', sub: 'Yüksek bireysel fosil yakıt salınımı', kg: 1150, factor: 'DEFRA: ~0,165–0,170 kg/km' }
         ],
-        fact: 'Aynı mesafede özel araç yerine toplu taşıma kullanmak, kişi başı karbon salınımını yaklaşık üçte bir oranında azaltır.'
+        fact: 'DEFRA 2024 verilerine göre benzinli araç ortalama 0,165 kg CO₂e/km, dizel araç 0,170 kg CO₂e/km salarken; yerel otobüs yolcu başına 0,108 kg CO₂e/km salar.'
       },
       {
         category: 'ulasim',
-        q: 'Hafta sonları ve kişisel işlerinizde özel araçla ortalama kaç km yol yaparsınız?',
+        q: 'Hafta sonu ve kişisel işlerinizde özel araçla haftalık ortalama kaç km yol kat edersiniz?',
         options: [
-          { label: '0 – 20 km arası', sub: 'Çok düşük kullanım', kg: 90 },
-          { label: '20 – 60 km arası', sub: 'Kısa şehir içi sürüş', kg: 320 },
-          { label: '60 – 150 km arası', sub: 'Orta-uzun mesafe', kg: 720 },
-          { label: '150 km ve üzeri', sub: 'Yoğun araç kullanımı', kg: 1380 }
+          { label: '0 – 20 km / hafta', sub: 'Yılda ≤ 1.000 km', kg: 90, factor: '≈ 90 kg CO₂e/yıl' },
+          { label: '21 – 60 km / hafta', sub: 'Yılda ~2.000 km', kg: 320, factor: '≈ 320 kg CO₂e/yıl' },
+          { label: '61 – 150 km / hafta', sub: 'Yılda ~4.500 km', kg: 720, factor: '≈ 720 kg CO₂e/yıl' },
+          { label: '150+ km / hafta', sub: 'Yılda ≥ 8.000 km', kg: 1380, factor: '≈ 1.380 kg CO₂e/yıl' }
         ],
-        fact: 'Ortalama bir benzinli otomobil her 100 kilometrede atmosfere yaklaşık 16,5 kg karbondioksit salar.'
+        fact: 'Haftada 50 km benzinli araç kullanımı yılda 50 × 52 × 0,1645 ≈ 428 kg CO₂e salınımına karşılık gelir.'
       },
       {
         category: 'ulasim',
-        q: 'Son bir yılda kaç kez uçak yolculuğu (tek yön) yaptınız?',
+        q: 'Son 1 yılda toplam kaç saatlik uçak yolculuğu (tek yön toplamı) gerçekleştirdiniz?',
         options: [
-          { label: 'Hiç uçmadım', sub: '0 uçuş', kg: 0 },
-          { label: '1 – 2 kısa uçuş', sub: 'Yurt içi gidiş-dönüş', kg: 420 },
-          { label: '3 – 4 uçuş', sub: 'Düzenli hava yolu kullanımı', kg: 980 },
-          { label: '5 veya daha fazla / uzun mesafe', sub: 'Yüksek havacılık izi', kg: 1950 }
+          { label: 'Hiç uçmadım (0 saat)', sub: 'Havacılık emisyonu yok', kg: 0, factor: '0 saat × 141 kg' },
+          { label: '1 – 3 saat (1–2 yurt içi uçuş)', sub: 'Yaklaşık 800–2.400 km', kg: 420, factor: '~3 saat × 141 kg/sa' },
+          { label: '4 – 7 saat (3–4 uçuş)', sub: 'Orta düzey hava yolu kullanımı', kg: 980, factor: '~7 saat × 141 kg/sa' },
+          { label: '8+ saat (yurt dışı / uzun mesafe)', sub: 'Yüksek ışınımsal zorlama (RF)', kg: 1950, factor: 'DEFRA: 0,176 kg/yolcu-km' }
         ],
-        fact: 'Yüksek irtifada gerçekleşen tek bir 1 saatlik uçuş, yolcu başına yaklaşık 141 kg CO₂ eşdeğeri etki oluşturabilir.'
+        fact: 'DEFRA 2024 faktörüne göre uçuşlarda yüksek irtifa etkisi (RF) dahil yolcu başına 0,1758 kg CO₂e/km (saatte ~141 kg) salınım oluşur.'
       },
       {
         category: 'ulasim',
-        q: 'Araç kullanırken veya seyahat planlarken yakıt tasarrufuna ne kadar dikkat edersiniz?',
+        q: 'Araç kullanımı ve sürüş verimliliğinde (bakım, lastik basıncı, araç paylaşımı) durumunuz nedir?',
         options: [
-          { label: 'Düzenli bakım ve araç paylaşımı yaparım', sub: 'Yüksek verimlilik', kg: 60 },
-          { label: 'Genellikle ekonomik hızda kullanırım', sub: 'Orta dikkat', kg: 180 },
-          { label: 'Çoğu zaman tek başıma ve plansız çıkarım', sub: 'Gereksiz kilometre', kg: 390 },
-          { label: 'Sık trafikte, yüksek devirde kullanırım', sub: 'Yüksek tüketim', kg: 620 }
+          { label: 'Düzenli bakım, eko-sürüş veya araç paylaşımı', sub: 'Yük verimliliği yüksek', kg: 60, factor: 'Düşük ek tüketim' },
+          { label: 'Sabit/ekonomik hız (80–90 km/sa), yıllık bakım', sub: 'Orta verimlilik', kg: 180, factor: 'Standart tüketim' },
+          { label: 'Çoğunlukla tek kişi ve plansız şehir içi sürüş', sub: 'Gereksiz yakıt kaybı', kg: 390, factor: '+%15 verimsizlik payı' },
+          { label: 'Sık dur-kalk, yüksek devir veya klima açık', sub: 'Maksimum yakıt tüketimi', kg: 620, factor: '+%25 verimsizlik payı' }
         ],
-        fact: 'Lastik basıncını doğru tutmak ve ani hızlanmalardan kaçınmak yakıt tüketimini ve salınımı %10\'a kadar azaltır.'
+        fact: 'Doğru lastik basıncı ve yumuşak hızlanma/frenleme alışkanlığı yakıt tüketimini ve CO₂ salınımını %10–15 oranında azaltabilir.'
       },
 
       // 2. ENERJİ VE EV YAŞAMI (4 soru)
       {
         category: 'enerji',
-        q: 'Evinizin ısınmasında ağırlıklı olarak hangi enerji kaynağı kullanılıyor?',
+        q: 'Evinizin ısınmasında ağırlıklı olarak hangi yakıt/sistem ve yalıtım düzeyi kullanılıyor?',
         options: [
-          { label: 'Güneş enerjisi / ısı pompası / yenilenebilir', sub: 'Temiz enerji', kg: 240 },
-          { label: 'İyi yalıtımlı evde doğalgaz', sub: 'Düşük kayıp', kg: 780 },
-          { label: 'Standart kombi veya elektrikli klima', sub: 'Orta salınım', kg: 1180 },
-          { label: 'Kömür / odun sobası veya yalıtımsız ısıtıcı', sub: 'Yüksek fosil salınım', kg: 1820 }
+          { label: 'Isı pompası / güneş enerjisi / yüksek yalıtım', sub: 'Yenilenebilir düşük salınım', kg: 240, factor: 'Düşük karbonlu ısınma' },
+          { label: 'Doğalgaz (mantolamalı, aylık ≤ 40 m³/kişi)', sub: 'Düşük fosil kayıp', kg: 780, factor: 'DEFRA: 2,045 kg CO₂e/m³' },
+          { label: 'Standart kombi veya inverter klima', sub: 'Orta düzey enerji yükü', kg: 1180, factor: 'Ortalama konut yükü' },
+          { label: 'Kömür / soba veya yalıtımsız elektrikli ısıtıcı', sub: 'Yüksek karbon yoğunluk', kg: 1820, factor: 'Yüksek fosil faktör' }
         ],
-        fact: 'TÜİK 2024 verilerine göre Türkiye\'deki toplam sera gazı emisyonlarının %71,8\'i enerji sektöründen kaynaklanmaktadır.'
+        fact: 'TÜİK 2024 sera gazı envanterine göre Türkiye\'de toplam emisyonların %71,8\'i (419,9 Mt CO₂e) enerji sektöründen kaynaklanmaktadır.'
       },
       {
         category: 'enerji',
-        q: 'Evinizdeki aydınlatma ve beyaz eşyaların enerji verimliliği nasıl?',
+        q: 'Evinizde aylık kişi başı ortalama elektrik tüketimi (fatura/kişi sayısı) hangi aralıktadır?',
         options: [
-          { label: 'Tamamı LED ampul ve A++ / A+++ cihazlar', sub: 'En verimli', kg: 190 },
-          { label: 'Çoğunlukla LED, yeni nesil cihazlar', sub: 'İyi seviye', kg: 360 },
-          { label: 'Karışık (eski ve yeni cihazlar bir arada)', sub: 'Orta tüketim', kg: 620 },
-          { label: 'Eski cihazlar ve klasik ampuller yaygın', sub: 'Yüksek tüketim', kg: 940 }
+          { label: '0 – 45 kWh / kişi / ay (tam LED + A+++)', sub: 'Çok verimli tüketim', kg: 190, factor: '≤ 250 kg CO₂e/yıl' },
+          { label: '46 – 85 kWh / kişi / ay (çoğunlukla LED)', sub: 'Dengeli ev tüketimi', kg: 360, factor: '~360 kg CO₂e/yıl' },
+          { label: '86 – 140 kWh / kişi / ay (karma cihazlar)', sub: 'Orta-yüksek tüketim', kg: 620, factor: '~620 kg CO₂e/yıl' },
+          { label: '140+ kWh / kişi / ay (eski cihazlar yaygın)', sub: 'Yüksek şebeke yükü', kg: 940, factor: 'ETKB: 0,469 kg/kWh' }
         ],
-        fact: 'LED ampuller, eski akkor ampullere göre %80\'e varan oranda daha az elektrik tüketerek çok daha uzun ömür sunar.'
+        fact: 'ETKB EVÇED 2023 verilerine göre Türkiye elektrik şebekesinde tüketilen her 1 kWh elektrik ortalama 0,469 kg CO₂e emisyona yol açar.'
       },
       {
         category: 'enerji',
-        q: 'Yazın klima veya kışın ek elektrikli ısıtıcı kullanım sıklığınız nedir?',
+        q: 'Yaz/kış mevsimlerinde klima veya ek elektrikli ısıtıcıyı günde ortalama kaç saat çalıştırırsınız?',
         options: [
-          { label: 'Çok nadir (doğal havalandırma tercih ederim)', sub: 'Minimal yük', kg: 120 },
-          { label: 'Sadece gerektiğinde, ekonomik modda', sub: 'Dengeli kullanım', kg: 340 },
-          { label: 'Mevsim boyunca her gün birkaç saat', sub: 'Düzenli tüketim', kg: 640 },
-          { label: 'Gün boyu yüksek güçte açık kalır', sub: 'Yoğun elektrik yükü', kg: 1080 }
+          { label: '0 – 1 saat (doğal havalandırma/gölgeleme)', sub: 'Minimal iklimlendirme yükü', kg: 120, factor: 'Minimal kWh yükü' },
+          { label: '1 – 3 saat (ekonomik mod, 24–26°C)', sub: 'Dengeli kullanım', kg: 340, factor: 'Orta kWh yükü' },
+          { label: '3 – 6 saat (düzenli mevsimlik)', sub: 'Yüksekçe mevsimsel yük', kg: 640, factor: 'Yüksekçe kWh yükü' },
+          { label: '6+ saat (gün boyu yüksek güç)', sub: 'Yoğun pik elektrik yükü', kg: 1080, factor: 'Yoğun kWh yükü' }
         ],
-        fact: 'Türkiye\'de tüketilen her 1 kilovat-saat (kWh) elektrik ortalama 0,469 kg CO₂ eşdeğeri emisyona neden olur.'
+        fact: 'Kışın termostatı 1°C düşürmek veya yazın 1°C yükseltmek iklimlendirme kaynaklı enerji tüketimini yaklaşık %6–8 oranında azaltır.'
       },
       {
         category: 'enerji',
-        q: 'Evde elektrik tasarrufu (fiş çekme, tam dolu makine çalıştırma) alışkanlığınız nasıl?',
+        q: 'Bekleme (stand-by) tüketimi ve beyaz eşya kullanım verimliliğinde durumunuz nedir?',
         options: [
-          { label: 'Her zaman fişleri çeker, tam dolu çalıştırırım', sub: 'Örnek alışkanlık', kg: 110 },
-          { label: 'Çoğunlukla dikkat ederim', sub: 'Bilinçli tüketim', kg: 260 },
-          { label: 'Bazen cihazları bekleme (stand-by) modunda unuturum', sub: 'Gizli tüketim', kg: 490 },
-          { label: 'Prizleri ve makine doluluğunu pek takip etmem', sub: 'Yüksek kayıp', kg: 780 }
+          { label: 'Prizleri/anahtarları kapatır, makineleri tam dolu çalıştırırım', sub: 'En verimli davranış', kg: 110, factor: 'Sıfıra yakın kayıp' },
+          { label: 'Çoğu zaman tam dolu çalıştırır, gereksiz ışıkları kapatırım', sub: 'İyi alışkanlık', kg: 260, factor: 'Düşük kayıp' },
+          { label: 'TV/modem/şarj adaptörleri sıkça prizde kalır', sub: 'Gizli (vampir) yük', kg: 490, factor: '%5–8 gizli tüketim' },
+          { label: 'Cihazları hiç fişten çekmem, yarım dolu çalıştırırım', sub: 'Yüksek gereksiz tüketim', kg: 780, factor: '%10+ enerji kaybı' }
         ],
-        fact: 'Bekleme (stand-by) modunda bırakılan televizyon, şarj aleti ve modemler ev elektrik faturasının %5–10\'unu oluşturabilir.'
+        fact: 'Bekleme modunda bırakılan elektronik cihazlar ortalama bir hanenin yıllık elektrik tüketiminin %5 ila %10\'unu oluşturabilir.'
       },
 
       // 3. BESLENME VE GIDA (4 soru)
       {
         category: 'beslenme',
-        q: 'Haftada ortalama kaç kez kırmızı et (dana, kuzu vb.) tüketirsiniz?',
+        q: 'Haftalık kırmızı et (dana, kuzu vb.) tüketim miktarınız yaklaşık nedir?',
         options: [
-          { label: 'Hiç tüketmem (vejetaryen / vegan ağırlıklı)', sub: 'En düşük gıda izi', kg: 420 },
-          { label: 'Haftada 1 kez veya daha az', sub: 'Az et tüketimi', kg: 860 },
-          { label: 'Haftada 2 – 4 kez', sub: 'Orta düzey tüketim', kg: 1420 },
-          { label: 'Neredeyse her gün', sub: 'Yüksek metan & CO₂ izi', kg: 2150 }
+          { label: 'Hiç / Vegan-Vejetaryen (0 g/gün)', sub: 'En düşük gıda karbon izi', kg: 420, factor: 'Scarborough: 2,89–3,81 kg/gün' },
+          { label: 'Az et (≤ 50 g/gün — haftada 1 öğün)', sub: 'Düşük hayvansal salınım', kg: 860, factor: 'Scarborough: 4,67 kg/gün' },
+          { label: 'Orta et (50–99 g/gün — haftada 2–4 öğün)', sub: 'Orta düzey metan & CO₂', kg: 1420, factor: 'Scarborough: 5,63 kg/gün' },
+          { label: 'Yoğun et (100+ g/gün — neredeyse her gün)', sub: 'Yüksek hayvansal ayak izi', kg: 2150, factor: 'Scarborough: 7,19 kg/gün' }
         ],
-        fact: 'Hayvancılık faaliyetleri özellikle metan gazı nedeniyle bitkisel beslenmeye kıyasla günde 2 ila 2,5 kat daha fazla sera gazı oluşturur.'
+        fact: 'Scarborough ve ark. çalışmasına göre yüksek et tüketimi (7,19 kg CO₂e/gün), vegan beslenmeden (2,89 kg CO₂e/gün) yaklaşık 2,5 kat fazladır.'
       },
       {
         category: 'beslenme',
-        q: 'Süt ürünleri (peynir, süt, yoğurt) ve paketli/işlenmiş gıda tüketiminiz nasıldır?',
+        q: 'Süt ürünleri (peynir, süt, yoğurt) ve işlenmiş/paketli gıda tüketim yoğunluğunuz nasıldır?',
         options: [
-          { label: 'Düşük düzeyde veya bitkisel alternatiflerle', sub: 'Hafif iz', kg: 280 },
-          { label: 'Dengeli, ev yapımı gıdalar ağırlıklı', sub: 'Orta iz', kg: 540 },
-          { label: 'Günlük yoğun süt ürünü ve ara sıra hazır gıda', sub: 'Yüksekçe iz', kg: 890 },
-          { label: 'Çok yoğun peynir/süt ve paketli abur cubur', sub: 'Yüksek işleme izi', kg: 1220 }
+          { label: 'Düşük düzeyde veya bitkisel alternatiflerle', sub: 'Hafif işleme izi', kg: 280, factor: 'Düşük süt/işleme yükü' },
+          { label: 'Dengeli, çoğunlukla taze ev yapımı öğünler', sub: 'Orta düzey', kg: 540, factor: 'Dengeli yük' },
+          { label: 'Her gün peynir/süt ve haftada birkaç hazır gıda', sub: 'Orta-yüksek', kg: 890, factor: 'Yüksek soğuk zincir yükü' },
+          { label: 'Günlük yoğun süt ürünü ve paketli atıştırmalık', sub: 'Yüksek işleme & ambalaj', kg: 1220, factor: 'Maksimum işleme yükü' }
         ],
-        fact: 'Sert peynirlerin 1 kilogramının üretilmesi, işleme ve soğuk zincir dahil yaklaşık 10–20 kg CO₂e salınımına yol açabilir.'
+        fact: '1 kg sert peynirin üretimi, yem, metan ve soğuk zincir süreçleriyle yaklaşık 10–20 kg CO₂e salınımına neden olabilmektedir.'
       },
       {
         category: 'beslenme',
-        q: 'Tükettiğiniz sebze ve meyveleri ne sıklıkla yerel ve mevsimlik olarak seçersiniz?',
+        q: 'Sebze-meyve alışverişinizde yerel/mevsimlik ürün oranı nedir?',
         options: [
-          { label: 'Neredeyse her zaman yerel pazar ve mevsiminde', sub: 'Kısa tedarik zinciri', kg: 160 },
-          { label: 'Çoğunlukla yerli ve mevsime uygun', sub: 'İyi tercih', kg: 310 },
-          { label: 'Karışık (süpermarket ağırlıklı)', sub: 'Orta taşıma yükü', kg: 520 },
-          { label: 'Sıklıkla ithal veya mevsim dışı sera ürünleri', sub: 'Yüksek taşıma izi', kg: 840 }
+          { label: '%80+ yerel pazar ve mevsiminde ürün', sub: 'Kısa tedarik zinciri', kg: 160, factor: 'Minimum gıda mili' },
+          { label: '%50–80 çoğunlukla yerli ve mevsimlik', sub: 'Düşük taşıma izi', kg: 310, factor: 'Düşük taşıma yükü' },
+          { label: 'Karışık (süpermarket ve mevsim dışı ürünler)', sub: 'Orta taşıma & sera yükü', kg: 520, factor: 'Orta gıda mili' },
+          { label: 'Sıkça ithal ve ısıtmalı sera ürünleri', sub: 'Yüksek taşıma/ısıtma izi', kg: 840, factor: 'Yüksek gıda mili' }
         ],
-        fact: 'Mevsimi dışında ısıtmalı seralarda yetiştirilen veya uzak ülkelerden taşınan gıdalar, yerel ürünlere göre katbekat fazla enerji gerektirir.'
+        fact: 'Mevsim dışı ısıtmalı seralarda yetiştirilen veya uzak ülkelerden taşınan ürünler, yerel ve mevsimlik gıdalara göre çok daha fazla enerji tüketir.'
       },
       {
         category: 'beslenme',
-        q: 'Evinizde veya okulda tabakta kalan ya da bozulan gıda israfı ne sıklıkta yaşanır?',
+        q: 'Evinizde satın alınan gıdaların tahmini yüzde kaçı bozulup çöpe gidiyor?',
         options: [
-          { label: 'Neredeyse sıfır (kalanları değerlendirir/kompost yaparız)', sub: 'Sıfır israf', kg: 80 },
-          { label: 'Çok nadir, planlı alışveriş yaparız', sub: 'Düşük israf', kg: 210 },
-          { label: 'Haftada birkaç kez gıda çöpe gider', sub: 'Orta israf', kg: 440 },
-          { label: 'Sık sık bayatlayan/kalan yiyecekleri atarız', sub: 'Yüksek metan riski', kg: 760 }
+          { label: '%0 – 2 (kalanlar değerlendirilir / kompost)', sub: 'Sıfır atık beslenme', kg: 80, factor: 'Minimum metan' },
+          { label: '%3 – 8 (nadiren küçük atıklar)', sub: 'Düşük gıda israfı', kg: 210, factor: 'Düşük israf' },
+          { label: '%9 – 20 (haftada birkaç kez)', sub: 'Orta gıda israfı', kg: 440, factor: 'Orta metan yükü' },
+          { label: '%20+ (sık sık bayatlayan/kalan gıda atılır)', sub: 'Yüksek metan salınımı', kg: 760, factor: 'Yüksek depolama metanı' }
         ],
-        fact: 'Çöplüğe atılan gıda atıkları oksijensiz ortamda çürüyerek karbondioksitten çok daha güçlü bir sera gazı olan metan üretir.'
+        fact: 'Düzenli depolama alanlarında oksijensiz çürüyen organik gıda atıkları, CO₂\'den çok daha güçlü ısınma etkisine sahip metan (CH₄) üretir.'
       },
 
       // 4. TÜKETİM VE ATIK YÖNETİMİ (4 soru)
       {
         category: 'tuketim',
-        q: 'Yeni kıyafet, ayakkabı veya hızlı moda ürünü alma sıklığınız nedir?',
+        q: 'Yıllık yeni kıyafet, ayakkabı ve hızlı moda ürünü alım sayınız nedir?',
         options: [
-          { label: 'Sadece ihtiyaç oldukça veya ikinci el alırım', sub: 'Sürdürülebilir moda', kg: 140 },
-          { label: 'Yılda birkaç temel parça alırım', sub: 'Ölçülü tüketim', kg: 340 },
-          { label: 'Ayda 1 – 2 yeni ürün alırım', sub: 'Orta-yüksek tüketim', kg: 680 },
-          { label: 'Neredeyse her hafta / çok sık alışveriş yaparım', sub: 'Yüksek tekstil izi', kg: 1180 }
+          { label: '0 – 4 parça / yıl (ihtiyaç veya ikinci el)', sub: 'Döngüsel ve sürdürülebilir', kg: 140, factor: 'Minimal tekstil izi' },
+          { label: '5 – 12 parça / yıl (mevsimlik temel alım)', sub: 'Ölçülü tüketim', kg: 340, factor: 'Düşük tekstil izi' },
+          { label: '13 – 24 parça / yıl (ayda 1–2 ürün)', sub: 'Hızlı moda eğilimi', kg: 680, factor: 'Orta-yüksek tekstil izi' },
+          { label: '25+ parça / yıl (çok sık alışveriş)', sub: 'Yüksek üretim & boyama izi', kg: 1180, factor: 'Yüksek tekstil izi' }
         ],
-        fact: 'Sadece bir adet pamuklu tişörtün üretiminden boyanmasına kadar yaklaşık 2.700 litre su ve 7–10 kg CO₂e harcanır.'
+        fact: 'Sadece tek bir pamuklu tişörtün üretiminden boyanmasına kadar yaklaşık 2.700 litre su ve 7–10 kg CO₂e kaynak tüketilir.'
       },
       {
         category: 'tuketim',
-        q: 'Evsel atıklarınızı (kağıt, plastik, cam, metal) ne ölçüde ayrıştırıyorsunuz?',
+        q: 'Günlük evsel atıklarınızı (kâğıt, plastik, cam, metal) ne oranda ayrıştırıyorsunuz?',
         options: [
-          { label: 'Düzenli ayrıştırır ve organik atıkları kompost yaparım', sub: 'Döngüsel yaşam', kg: 40 },
-          { label: 'Kağıt, plastik ve camı düzenli geri dönüşüme atarım', sub: 'Temel ayrıştırma', kg: 140 },
-          { label: 'Bazen ayrıştırırım, çoğu karışık çöpe gider', sub: 'Eksik dönüşüm', kg: 320 },
-          { label: 'Hiç ayrıştırmam, hepsi tek çöpe gider', sub: 'Yüksek depolama izi', kg: 540 }
+          { label: '%80+ ayrıştırma + organik kompost', sub: 'Kapalı döngü yönetim', kg: 40, factor: 'DEFRA: 6,41 kg/ton dönüşüm' },
+          { label: '%50–80 temel geri dönüşüm kutuları', sub: 'Düzenli ayrıştırma', kg: 140, factor: 'Düşük depolama yükü' },
+          { label: '%10–49 ara sıra ayrıştırma', sub: 'Kısmi geri dönüşüm', kg: 320, factor: 'Yüksekçe depolama yükü' },
+          { label: 'Hiç ayrıştırmam (tümü karışık çöp)', sub: 'Düzenli depolama ağırlıklı', kg: 540, factor: 'DEFRA: 497 kg/ton depolama' }
         ],
-        fact: 'TÜİK 2024 verilerine göre Türkiye\'de kişi başına günlük ortalama 1,09 kg belediye atığı üretilmektedir.'
+        fact: 'TÜİK 2024 verilerine göre Türkiye\'de kişi başı günlük belediye atığı 1,09 kg\'dır. Geri dönüşüm (6,41 kg/ton) depolamadan (497 kg/ton) çok daha az CO₂e üretir.'
       },
       {
         category: 'tuketim',
-        q: 'Günlük yaşamda tek kullanımlık plastik (poşet, pet şişe, pipet) kullanımınız nasıl?',
+        q: 'Haftalık tek kullanımlık plastik (pet şişe, poşet, bardak) kullanımınız kaç adettir?',
         options: [
-          { label: 'Matara ve bez çanta kullanırım, neredeyse sıfır', sub: 'Sıfır atık dostu', kg: 50 },
-          { label: 'Çoğunlukla kaçınırım, sadece zorunluysa alırım', sub: 'Düşük plastik', kg: 180 },
-          { label: 'Haftada birkaç kez pet şişe veya paketli içecek alırım', sub: 'Orta plastik', kg: 390 },
-          { label: 'Her gün yoğun tek kullanımlık plastik tüketirim', sub: 'Yüksek petrokimya izi', kg: 690 }
+          { label: '0 – 2 adet (matara ve bez çanta)', sub: 'Sıfır atık alışkanlığı', kg: 50, factor: 'Minimal plastik' },
+          { label: '3 – 7 adet (sadece zorunlu hâllerde)', sub: 'Düşük plastik', kg: 180, factor: 'Düşük petrokimya izi' },
+          { label: '8 – 15 adet (haftalık düzenli tüketim)', sub: 'Orta plastik yükü', kg: 390, factor: 'Orta petrokimya izi' },
+          { label: '16+ adet (günlük yoğun kullanım)', sub: 'Yüksek ambalaj izi', kg: 690, factor: 'Yüksek petrokimya izi' }
         ],
-        fact: 'Plastik üretimi petrol türevlerine dayanır ve bir pet şişenin doğada çözünmesi yüzlerce yıl sürer.'
+        fact: 'Plastik üretimi fosil yakıt türevlerine dayanır ve geri dönüştürülmeyen bir pet şişenin doğada çözünmesi yüzlerce yıl sürebilir.'
       },
       {
         category: 'tuketim',
-        q: 'Telefon, bilgisayar gibi elektronik cihazlarınızı ortalama kaç yılda bir yenilersiniz?',
+        q: 'Akıllı telefon, tablet veya bilgisayarınızı ortalama kaç yılda bir değiştiriyorsunuz?',
         options: [
-          { label: '4 yıldan uzun süre kullanır, bozulunca tamir ettiririm', sub: 'Uzun ömürlü', kg: 120 },
-          { label: '3 – 4 yılda bir değiştiririm', sub: 'Makul kullanım', kg: 290 },
-          { label: 'Her 2 yılda bir yenilerim', sub: 'Hızlı yenileme', kg: 580 },
-          { label: 'Her yıl yeni modele geçerim', sub: 'Çok yüksek e-atık izi', kg: 980 }
+          { label: '4+ yıl (arızada tamir / batarya değişimi)', sub: 'Uzun kullanım ömrü', kg: 120, factor: 'Yıllıklaştırılmış düşük iz' },
+          { label: '3 – 4 yılda bir', sub: 'Makul yenileme döngüsü', kg: 290, factor: 'Orta üretim payı' },
+          { label: '2 yılda bir', sub: 'Hızlı elektronik tüketimi', kg: 580, factor: 'Yüksekçe e-atık' },
+          { label: 'Her yıl yeni modele geçerim', sub: 'Çok yüksek madencilik izi', kg: 980, factor: 'Maksimum gömülü karbon' }
         ],
-        fact: 'Bir akıllı telefonun karbon ayak izinin yaklaşık %80\'i kullanım sırasında değil, nadir metallerin çıkarılıp üretilmesi aşamasında oluşur.'
+        fact: 'Bir akıllı telefonun yaşam döngüsü karbon ayak izinin yaklaşık %80\'i kullanım sırasında değil, nadir metallerin çıkarılıp üretilmesi aşamasında oluşur.'
       },
 
       // 5. SU VE DİJİTAL AYAK İZİ (4 soru)
       {
         category: 'su_dijital',
-        q: 'Günlük ortalama duş süreniz ne kadardır?',
+        q: 'Günlük ortalama sıcak duş süreniz nedir?',
         options: [
-          { label: '5 dakika veya daha kısa', sub: 'Su ve enerji dostu', kg: 90 },
-          { label: '6 – 10 dakika arası', sub: 'Dengeli süre', kg: 210 },
-          { label: '11 – 20 dakika arası', sub: 'Yüksek sıcak su tüketimi', kg: 420 },
-          { label: '20 dakikadan uzun veya sık küvet kullanımı', sub: 'Çok yüksek ısıtma izi', kg: 710 }
+          { label: '≤ 5 dakika', sub: 'Su ve ısıtma enerjisi dostu', kg: 90, factor: '≈ 45 L su/duş' },
+          { label: '6 – 10 dakika', sub: 'Dengeli sıcak su kullanımı', kg: 210, factor: '≈ 90 L su/duş' },
+          { label: '11 – 20 dakika', sub: 'Yüksek ısıtma enerjisi', kg: 420, factor: '≈ 170 L su/duş' },
+          { label: '20+ dakika veya sık küvet', sub: 'Çok yüksek su & enerji yükü', kg: 710, factor: '≥ 220 L su/duş' }
         ],
-        fact: 'Sadece suyun kendisi değil, onu ısıtmak için kullanılan doğalgaz veya elektrik sıcak duşların karbon izini hızla büyütür.'
+        fact: 'Sıcak duşta asıl karbon maliyeti suyu ısıtmak için harcanan doğalgaz/elektriktir; duş süresini yarıya indirmek her iki kaynağı da korur.'
       },
       {
         category: 'su_dijital',
-        q: 'Musluk kullanımı ve su tasarruf ekipmanlarına ne kadar özen gösterirsiniz?',
+        q: 'Musluk kullanımı ve tasarruflu armatür (perlatör, tasarruf başlığı) durumunuz nedir?',
         options: [
-          { label: 'Tasarruflu başlık var, diş fırçalarken hep kapatırım', sub: 'Yüksek tasarruf', kg: 50 },
-          { label: 'Çoğunlukla suyu boşa akıtmamaya çalışırım', sub: 'İyi alışkanlık', kg: 140 },
-          { label: 'Bazen açık unuturum', sub: 'Orta israf', kg: 290 },
-          { label: 'Su tasarrufu alışkanlığım pek yok', sub: 'Yüksek su yükü', kg: 490 }
+          { label: 'Tasarruflu başlık var, diş fırçalarken hep kapatırım', sub: 'Maksimum su verimliliği', kg: 50, factor: 'Düşük pompa/arıtma izi' },
+          { label: 'Çoğunlukla suyu boşa akıtmam', sub: 'Bilinçli tüketim', kg: 140, factor: 'Dengeli yük' },
+          { label: 'Tasarruflu başlık yok, bazen açık kalır', sub: 'Orta su kaybı', kg: 290, factor: 'Gereksiz pompa yükü' },
+          { label: 'Su tasarrufuna özel dikkat göstermem', sub: 'Yüksek su & arıtma izi', kg: 490, factor: 'Yüksek su ayak izi' }
         ],
-        fact: 'İçme suyunun barajlardan evlerimize pompalanıp arıtılması ciddi miktarda elektrik enerjisi gerektirir.'
+        fact: 'Barajlardan evlerimize gelen suyun pompalanması, arıtılması ve atık suyun geri işlenmesi ciddi elektrik tüketimi gerektirir.'
       },
       {
         category: 'su_dijital',
-        q: 'Günlük ortalama yüksek çözünürlüklü video izleme (YouTube/dizi) ve çevrimiçi oyun süreniz nedir?',
+        q: 'Günlük yüksek çözünürlüklü video akışı (YouTube/dizi) ve çevrimiçi oyun süreniz nedir?',
         options: [
-          { label: 'Günde 1 saatten az', sub: 'Düşük veri tüketimi', kg: 70 },
-          { label: '1 – 3 saat arası', sub: 'Orta dijital iz', kg: 190 },
-          { label: '3 – 6 saat arası', sub: 'Yoğun akış', kg: 390 },
-          { label: '6 saatten fazla (HD / 4K sürekli)', sub: 'Yüksek veri merkezi yükü', kg: 680 }
+          { label: '0 – 1 saat / gün', sub: 'Düşük veri transferi', kg: 70, factor: 'Düşük sunucu yükü' },
+          { label: '1 – 3 saat / gün (genelde 720p–1080p)', sub: 'Orta dijital iz', kg: 190, factor: 'Orta sunucu yükü' },
+          { label: '3 – 6 saat / gün (HD / Full HD)', sub: 'Yoğun ağ ve veri kullanımı', kg: 390, factor: 'Yüksekçe veri yükü' },
+          { label: '6+ saat / gün (4K / sürekli akış)', sub: 'Çok yüksek veri merkezi yükü', kg: 680, factor: 'Maksimum dijital yük' }
         ],
-        fact: 'İzlediğiniz her video, dünyadaki dev veri merkezleri ve ağ sunucularından enerji çekerek dolaylı CO₂ salınımı yaratır.'
+        fact: 'Yüksek çözünürlüklü (4K) video akışı, düşük çözünürlüğe (480p) göre katbekat fazla veri aktarımı ve sunucu enerjisi gerektirir.'
       },
       {
         category: 'su_dijital',
-        q: 'E-posta, bulut depolama ve ekran parlaklığı/şarj alışkanlığınız nasıldır?',
+        q: 'Bulut depolama, e-posta temizliği ve cihaz güç yönetimi alışkanlığınız nasıldır?',
         options: [
-          { label: 'Gereksiz mail ve dosyaları siler, düşük parlaklık kullanırım', sub: 'Dijital temizlik', kg: 40 },
-          { label: 'Ara sıra temizlik yapar, güç tasarrufu açarım', sub: 'Dengeli', kg: 110 },
-          { label: 'Binlerce okunmamış mail ve sürekli açık bildirimler var', sub: 'Gereksiz depolama', kg: 240 },
-          { label: 'Sınırsız bulut yedeği ve sürekli şarjda kullanım', sub: 'Yüksek dijital yük', kg: 410 }
+          { label: 'Düzenli mail/dosya silme ve düşük ekran parlaklığı', sub: 'Dijital hijyen yüksek', kg: 40, factor: 'Minimal bulut yükü' },
+          { label: 'Ara sıra temizlik ve güç tasarrufu modu', sub: 'Dengeli kullanım', kg: 110, factor: 'Düşük bulut yükü' },
+          { label: 'Binlerce okunmamış mail ve sürekli senkronizasyon', sub: 'Gereksiz sunucu yükü', kg: 240, factor: 'Orta depolama izi' },
+          { label: 'Sınırsız bulut yedeği ve sürekli şarjda kullanım', sub: 'Yüksek dijital depolama izi', kg: 410, factor: 'Yüksek veri saklama izi' }
         ],
-        fact: 'Ekli büyük dosyalar barındıran tek bir e-postanın yıllarca sunucuda saklanması, küçük de olsa sürekli elektrik tüketimi demektir.'
+        fact: 'Bulut sunucularında yıllarca tutulan gereksiz fotoğraf yedekleri ve büyük ekli e-postalar soğutma ve depolama elektriği tüketmeye devam eder.'
       }
     ];
 
     // State
-    let userName = '';
+    let participantGroup = '';
     let currentIdx = 0;
     let answers = new Array(QUESTIONS.length).fill(null); // stores selected option index
     let isTransitioning = false;
@@ -883,8 +878,7 @@
     const quizView = document.getElementById('quizView');
     const resultView = document.getElementById('resultView');
     const startForm = document.getElementById('startForm');
-    const userNameInput = document.getElementById('userNameInput');
-    const nameError = document.getElementById('nameError');
+    const groupError = document.getElementById('groupError');
     const prevBtn = document.getElementById('prevBtn');
 
     function showToast(msg, icon = '✅') {
@@ -950,20 +944,28 @@
       }
     }
 
+    // Participant Group Button Selection
+    document.querySelectorAll('.group-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        participantGroup = btn.getAttribute('data-group');
+        groupError.classList.add('hidden');
+        document.querySelectorAll('.group-btn').forEach(b => {
+          b.classList.remove('border-emerald-600', 'bg-emerald-50', 'ring-2', 'ring-emerald-400/50', 'text-emerald-900');
+          b.classList.add('border-slate-200', 'bg-white', 'text-slate-800');
+        });
+        btn.classList.remove('border-slate-200', 'bg-white', 'text-slate-800');
+        btn.classList.add('border-emerald-600', 'bg-emerald-50', 'ring-2', 'ring-emerald-400/50', 'text-emerald-900');
+      });
+    });
+
     // Start Form Handler
     startForm.addEventListener('submit', (e) => {
       e.preventDefault();
-      const val = userNameInput.value.trim();
-      if (!val) {
-        nameError.classList.remove('hidden');
-        userNameInput.focus();
+      if (!participantGroup) {
+        groupError.classList.remove('hidden');
         return;
       }
-      nameError.classList.add('hidden');
-      userName = val;
-      try {
-        localStorage.setItem('izim48_last_name', userName);
-      } catch (_) {}
+      groupError.classList.add('hidden');
       currentIdx = 0;
       answers = new Array(QUESTIONS.length).fill(null);
       introView.classList.add('hidden');
@@ -1012,7 +1014,7 @@
       document.getElementById('quizCatName').textContent = cat.name;
 
       document.getElementById('quizCurrentNum').textContent = currentIdx + 1;
-      document.getElementById('quizUserGreeting').textContent = `• ${userName}`;
+      document.getElementById('quizUserGreeting').textContent = `• ${participantGroup}`;
       document.getElementById('quizProgressBar').style.width = `${((currentIdx + 1) / QUESTIONS.length) * 100}%`;
       document.getElementById('questionSubIndex').textContent = `${catIdx}. Öncül: ${cat.name} • Soru ${inCatIdx}/4`;
       document.getElementById('questionText').textContent = qObj.q;
@@ -1048,6 +1050,7 @@
             <span class="flex-1">
               <span class="block text-sm sm:text-base font-bold text-slate-900 leading-snug">${opt.label}</span>
               <span class="block text-xs font-medium text-slate-500 mt-1">${opt.sub}</span>
+              ${opt.factor ? `<span class="inline-block text-[10px] font-semibold text-teal-700 bg-teal-50 border border-teal-100 px-2 py-0.5 rounded-md mt-1.5">${opt.factor}</span>` : ''}
             </span>
           </button>
         `;
@@ -1088,25 +1091,45 @@
 
     function calculateResults() {
       const catTotals = {};
-      CATEGORIES.forEach(c => { catTotals[c.id] = 0; });
+      const catMin = {};
+      const catMax = {};
+      CATEGORIES.forEach(c => { catTotals[c.id] = 0; catMin[c.id] = 0; catMax[c.id] = 0; });
 
       let totalKg = 0;
+      let totalMinKg = 0;
+      let totalMaxKg = 0;
       QUESTIONS.forEach((qObj, idx) => {
         const chosenIdx = answers[idx] !== null ? answers[idx] : 0;
         const kg = qObj.options[chosenIdx].kg;
+        const kgs = qObj.options.map(o => o.kg);
+        const qMin = Math.min(...kgs);
+        const qMax = Math.max(...kgs);
         catTotals[qObj.category] += kg;
+        catMin[qObj.category] += qMin;
+        catMax[qObj.category] += qMax;
         totalKg += kg;
+        totalMinKg += qMin;
+        totalMaxKg += qMax;
       });
 
       const totalTons = totalKg / 1000;
+      const overallScore = totalMaxKg > totalMinKg
+        ? Math.max(0, Math.min(100, Math.round(((totalMaxKg - totalKg) / (totalMaxKg - totalMinKg)) * 100)))
+        : 100;
+      const treesNeeded = Math.max(1, Math.ceil(totalKg / 22));
+
       const breakdown = CATEGORIES.map(cat => {
         const kg = catTotals[cat.id];
         const tons = kg / 1000;
         const pct = totalKg > 0 ? (kg / totalKg) * 100 : 0;
-        return { ...cat, kg, tons, pct };
+        const span = catMax[cat.id] - catMin[cat.id];
+        const score = span > 0
+          ? Math.max(0, Math.min(100, Math.round(((catMax[cat.id] - kg) / span) * 100)))
+          : 100;
+        return { ...cat, kg, tons, pct, score };
       });
 
-      return { totalKg, totalTons, breakdown };
+      return { totalKg, totalTons, overallScore, treesNeeded, breakdown };
     }
 
     function formatPctDiff(userTons, refTons) {
@@ -1122,13 +1145,14 @@
       const sorted = [...res.breakdown].sort((a, b) => b.kg - a.kg);
       const lines = [
         `İZİM48 — Karbon Ayak İzi Test Sonucu`,
-        `Okul: Köyceğiz Anadolu Lisesi (TÜBİTAK Projesi)`,
-        `Araştırmacılar: Fatmanur Müzeyyen AYHAN & Selver Selin CEYLAN`,
+        `Proje: TÜBİTAK 2204-A Araştırma Projesi`,
         `Tarih: ${dateStr}`,
         `----------------------------------------`,
-        `Katılımcı Adı: ${userName}`,
+        `Katılımcı Grubu: ${participantGroup}`,
         `Yıllık Toplam Karbon Ayak İzi: ${res.totalTons.toFixed(2)} ton CO2e/yıl (${Math.round(res.totalKg).toLocaleString('tr-TR')} kg)`,
         `Seviye: ${level.label}`,
+        `Genel Sürdürülebilirlik Skoru: ${res.overallScore}/100`,
+        `Yıllık Ağaç Telafisi: ~${res.treesNeeded} olgun ağaç`,
         `----------------------------------------`,
         `5 ÖNCÜL DAĞILIMI:`
       ];
@@ -1156,7 +1180,7 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
 
       // Header & Summary
-      document.getElementById('resultUserName').textContent = userName;
+      document.getElementById('resultUserName').textContent = participantGroup;
       const lvlBadge = document.getElementById('resultLevelBadge');
       lvlBadge.className = `inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm font-extrabold mb-3 shadow-sm ${level.badgeClass}`;
       lvlBadge.textContent = level.label;
@@ -1175,7 +1199,9 @@
         confetti({ particleCount: 70, spread: 65, origin: { y: 0.55 }, colors: ['#10b981', '#34d399', '#38bdf8', '#fde047'] });
       }
 
-      // Benchmarks
+      // Benchmarks & Ecological Metrics
+      document.getElementById('overallScoreNum').textContent = res.overallScore;
+      document.getElementById('treeOffsetNum').textContent = res.treesNeeded.toLocaleString('tr-TR');
       document.getElementById('compareWorld').textContent = formatPctDiff(res.totalTons, 4.74);
       document.getElementById('compareTrCo2').textContent = formatPctDiff(res.totalTons, 5.35);
       document.getElementById('compareTrGhg').textContent = formatPctDiff(res.totalTons, 6.80);
@@ -1199,6 +1225,7 @@
               <div class="text-right">
                 <span class="text-sm font-black text-slate-900">${item.tons.toFixed(2).replace('.', ',')} ton</span>
                 <span class="text-xs font-semibold text-slate-500 ml-1">(${Math.round(item.kg).toLocaleString('tr-TR')} kg)</span>
+                <span class="inline-block ml-1.5 text-[10px] font-extrabold px-2 py-0.5 rounded-full ${item.score >= 70 ? 'bg-emerald-100 text-emerald-800' : item.score >= 45 ? 'bg-amber-100 text-amber-800' : 'bg-rose-100 text-rose-800'}">Skor: ${item.score}/100</span>
               </div>
             </div>
             <div class="flex items-center gap-3">
@@ -1211,48 +1238,105 @@
         `;
       }).join('');
 
-      // Chart.js Doughnut
+      // Chart.js Doughnut / Radar Toggle
       const ctx = document.getElementById('breakdownChart').getContext('2d');
-      if (chartInstance) {
-        chartInstance.destroy();
-      }
-      chartInstance = new Chart(ctx, {
-        type: 'doughnut',
-        data: {
-          labels: res.breakdown.map(b => b.shortName),
-          datasets: [{
-            data: res.breakdown.map(b => Number(b.tons.toFixed(2))),
-            backgroundColor: res.breakdown.map(b => b.color),
-            borderWidth: 3,
-            borderColor: '#ffffff',
-            hoverOffset: 8
-          }]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          cutout: '62%',
-          plugins: {
-            legend: {
-              position: 'bottom',
-              labels: {
-                usePointStyle: true,
-                padding: 14,
-                font: { family: 'Inter', size: 12, weight: '600' }
-              }
+      const tabDoughnut = document.getElementById('chartTabDoughnut');
+      const tabRadar = document.getElementById('chartTabRadar');
+      const chartHeading = document.getElementById('chartHeading');
+      const chartCaption = document.getElementById('chartCaption');
+
+      function drawChart(mode) {
+        if (chartInstance) chartInstance.destroy();
+        if (mode === 'radar') {
+          chartHeading.textContent = 'Sürdürülebilirlik Skor Haritası';
+          chartCaption.textContent = 'Her eksende 100\'e yakın puan düşük karbon salınımını ve yüksek sürdürülebilirliği gösterir.';
+          tabRadar.className = 'px-2.5 py-1 rounded-lg bg-white text-slate-900 shadow-sm transition';
+          tabDoughnut.className = 'px-2.5 py-1 rounded-lg text-slate-500 hover:text-slate-800 transition';
+          chartInstance = new Chart(ctx, {
+            type: 'radar',
+            data: {
+              labels: res.breakdown.map(b => b.shortName),
+              datasets: [{
+                label: 'Skor (0–100)',
+                data: res.breakdown.map(b => b.score),
+                fill: true,
+                backgroundColor: 'rgba(16, 185, 129, 0.22)',
+                borderColor: '#059669',
+                pointBackgroundColor: res.breakdown.map(b => b.color),
+                pointBorderColor: '#fff',
+                pointRadius: 5,
+                borderWidth: 2.5
+              }]
             },
-            tooltip: {
-              callbacks: {
-                label: (context) => {
-                  const idx = context.dataIndex;
-                  const item = res.breakdown[idx];
-                  return ` ${item.tons.toFixed(2)} ton (${Math.round(item.kg)} kg) — %${item.pct.toFixed(1)}`;
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              scales: {
+                r: {
+                  min: 0,
+                  max: 100,
+                  ticks: { stepSize: 25, backdropColor: 'transparent', font: { size: 10 } },
+                  pointLabels: { font: { family: 'Inter', size: 11, weight: '700' } }
+                }
+              },
+              plugins: {
+                legend: { display: false },
+                tooltip: {
+                  callbacks: {
+                    label: (c) => ` Skor: ${c.raw}/100`
+                  }
                 }
               }
             }
-          }
+          });
+        } else {
+          chartHeading.textContent = 'Yüzdelik Pay';
+          chartCaption.textContent = 'Her dilim toplam yıllık CO₂e salınımınızın ilgili öncüldeki yüzdelik payını gösterir.';
+          tabDoughnut.className = 'px-2.5 py-1 rounded-lg bg-white text-slate-900 shadow-sm transition';
+          tabRadar.className = 'px-2.5 py-1 rounded-lg text-slate-500 hover:text-slate-800 transition';
+          chartInstance = new Chart(ctx, {
+            type: 'doughnut',
+            data: {
+              labels: res.breakdown.map(b => b.shortName),
+              datasets: [{
+                data: res.breakdown.map(b => Number(b.tons.toFixed(2))),
+                backgroundColor: res.breakdown.map(b => b.color),
+                borderWidth: 3,
+                borderColor: '#ffffff',
+                hoverOffset: 8
+              }]
+            },
+            options: {
+              responsive: true,
+              maintainAspectRatio: false,
+              cutout: '62%',
+              plugins: {
+                legend: {
+                  position: 'bottom',
+                  labels: {
+                    usePointStyle: true,
+                    padding: 14,
+                    font: { family: 'Inter', size: 12, weight: '600' }
+                  }
+                },
+                tooltip: {
+                  callbacks: {
+                    label: (context) => {
+                      const idx = context.dataIndex;
+                      const item = res.breakdown[idx];
+                      return ` ${item.tons.toFixed(2)} ton (${Math.round(item.kg)} kg) — %${item.pct.toFixed(1)}`;
+                    }
+                  }
+                }
+              }
+            }
+          });
         }
-      });
+      }
+
+      drawChart('doughnut');
+      tabDoughnut.onclick = () => drawChart('doughnut');
+      tabRadar.onclick = () => drawChart('radar');
 
       // Personalized Recommendations (Top 3 highest categories)
       const recGrid = document.getElementById('recommendationsGrid');
@@ -1277,7 +1361,7 @@
 
       // Wire action buttons for current result
       const emailBody = buildEmailBody(res, level);
-      const emailSubject = `İZİM48 Karbon Ayak İzi Sonucu - ${userName} (${res.totalTons.toFixed(2)} ton/yıl)`;
+      const emailSubject = `İZİM48 Karbon Ayak İzi Sonucu - ${participantGroup} (${res.totalTons.toFixed(2)} ton/yıl)`;
 
       const mailtoUrl = `mailto:${TARGET_EMAIL}?subject=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
       const gmailUrl = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(TARGET_EMAIL)}&su=${encodeURIComponent(emailSubject)}&body=${encodeURIComponent(emailBody)}`;
@@ -1288,24 +1372,30 @@
       autoSendBtn.disabled = false;
       autoSendBtn.innerHTML = '<span>🚀</span><span>Sonucu Otomatik Gönder</span>';
 
-      autoSendBtn.onclick = async () => {
+      const sendResultToWebhook = async (isManual = false) => {
         if (!WEBHOOK_URL || !WEBHOOK_URL.startsWith('https://')) {
-          autoSendStatus.className = 'mt-3 text-xs font-semibold rounded-xl px-4 py-2.5 bg-amber-50 border border-amber-200 text-amber-900';
-          autoSendStatus.innerHTML = '⚠️ Otomatik arka plan gönderimi için <code>index.html</code> içindeki <code>WEBHOOK_URL</code> alanına Google Apps Script bağlantınızı yapıştırın. Şimdilik <strong>Gmail ile Gönder</strong> butonunu kullanabilirsiniz.';
-          autoSendStatus.classList.remove('hidden');
-          openModal();
+          if (isManual) {
+            autoSendStatus.className = 'mt-3 text-xs font-semibold rounded-xl px-4 py-2.5 bg-amber-50 border border-amber-200 text-amber-900';
+            autoSendStatus.innerHTML = '⚠️ Otomatik arka plan gönderimi için <code>index.html</code> içindeki <code>WEBHOOK_URL</code> alanına Google Apps Script bağlantınızı yapıştırın. ';
+            autoSendStatus.classList.remove('hidden');
+          }
           return;
         }
 
         autoSendBtn.disabled = true;
-        autoSendBtn.innerHTML = '<span>⏳</span><span>Gönderiliyor...</span>';
+        autoSendBtn.innerHTML = '<span>⏳</span><span>Otomatik Kaydediliyor...</span>';
+        autoSendStatus.className = 'mt-3 text-xs font-semibold rounded-xl px-4 py-2.5 bg-sky-50 border border-sky-200 text-sky-900';
+        autoSendStatus.textContent = '⏳ Sonucunuz otomatik olarak proje veri tablosuna otomatik olarak kaydediliyor...';
+        autoSendStatus.classList.remove('hidden');
 
         const payload = {
           tarih: new Date().toLocaleString('tr-TR'),
-          adSoyad: userName,
+          adSoyad: participantGroup,
           toplamTon: Number(res.totalTons.toFixed(2)),
           toplamKg: Math.round(res.totalKg),
           seviye: level.label,
+          skor: res.overallScore,
+          agacTelafi: res.treesNeeded,
           ulasimTon: Number((res.breakdown.find(b => b.id === 'ulasim')?.tons || 0).toFixed(2)),
           enerjiTon: Number((res.breakdown.find(b => b.id === 'enerji')?.tons || 0).toFixed(2)),
           beslenmeTon: Number((res.breakdown.find(b => b.id === 'beslenme')?.tons || 0).toFixed(2)),
@@ -1322,93 +1412,21 @@
             headers: { 'Content-Type': 'text/plain;charset=utf-8' },
             body: JSON.stringify(payload)
           });
-          autoSendBtn.innerHTML = '<span>✅</span><span>Gönderildi!</span>';
+          autoSendBtn.innerHTML = '<span>✅</span><span>Otomatik Kaydedildi</span>';
           autoSendStatus.className = 'mt-3 text-xs font-semibold rounded-xl px-4 py-2.5 bg-emerald-50 border border-emerald-200 text-emerald-900';
-          autoSendStatus.textContent = '✅ Sonucunuz başarıyla proje veri tablosuna kaydedildi ve karbonayakizim48@gmail.com adresine iletildi!';
+          autoSendStatus.textContent = '✅ Sonucunuz test bittiği an proje veri tablosuna kaydedildi otomatik olarak kaydedildi!';
           autoSendStatus.classList.remove('hidden');
-          showToast('Sonuç otomatik olarak gönderildi!', '✅');
+          showToast('Sonuç otomatik kaydedildi ve mail atıldı!', '✅');
         } catch (err) {
           autoSendBtn.disabled = false;
-          autoSendBtn.innerHTML = '<span>🚀</span><span>Tekrar Dene</span>';
+          autoSendBtn.innerHTML = '<span>🚀</span><span>Tekrar Gönder</span>';
           autoSendStatus.className = 'mt-3 text-xs font-semibold rounded-xl px-4 py-2.5 bg-rose-50 border border-rose-200 text-rose-800';
-          autoSendStatus.textContent = 'Bağlantı hatası oluştu. Lütfen Gmail ile Gönder veya Kopyala seçeneğini kullanın.';
+          autoSendStatus.textContent = 'Otomatik gönderimde bağlantı hatası oluştu. Lütfen "Tekrar Gönder" butonunu kullanabilirsiniz.';
           autoSendStatus.classList.remove('hidden');
         }
       };
 
-      const sendEmailBtn = document.getElementById('sendEmailBtn');
-      const mailtoFallbackBtn = document.getElementById('mailtoFallbackBtn');
-      const emailModal = document.getElementById('emailModal');
-      const modalGmailLink = document.getElementById('modalGmailLink');
-      const modalMailtoLink = document.getElementById('modalMailtoLink');
-      const modalEmailText = document.getElementById('modalEmailText');
-
-      sendEmailBtn.setAttribute('href', gmailUrl);
-      mailtoFallbackBtn.setAttribute('href', mailtoUrl);
-      modalGmailLink.setAttribute('href', gmailUrl);
-      modalMailtoLink.setAttribute('href', mailtoUrl);
-      modalEmailText.value = `Kime: ${TARGET_EMAIL}\nKonu: ${emailSubject}\n\n${emailBody}`;
-
-      const openModal = () => {
-        emailModal.classList.remove('hidden');
-        emailModal.classList.add('flex');
-      };
-      const closeModal = () => {
-        emailModal.classList.add('hidden');
-        emailModal.classList.remove('flex');
-      };
-
-      sendEmailBtn.onclick = () => {
-        showToast('Gmail hazır mesajla açılıyor...', '📧');
-        setTimeout(openModal, 450);
-      };
-      mailtoFallbackBtn.onclick = () => {
-        showToast('Varsayılan mail uygulaması açılıyor...', '✉️');
-        setTimeout(openModal, 450);
-      };
-      document.getElementById('closeEmailModal').onclick = closeModal;
-      emailModal.onclick = (e) => {
-        if (e.target === emailModal) closeModal();
-      };
-      document.getElementById('modalCopyBtn').onclick = async () => {
-        const text = modalEmailText.value;
-        try {
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            await navigator.clipboard.writeText(text);
-          } else {
-            modalEmailText.select();
-            document.execCommand('copy');
-          }
-          showToast('Mesaj içeriği panoya kopyalandı!', '📋');
-        } catch (_) {
-          modalEmailText.select();
-          document.execCommand('copy');
-          showToast('Mesaj içeriği panoya kopyalandı!', '📋');
-        }
-      };
-
-      document.getElementById('copyResultBtn').onclick = async () => {
-        const text = `${emailSubject}\n\n${emailBody}`;
-        try {
-          if (navigator.clipboard && navigator.clipboard.writeText) {
-            await navigator.clipboard.writeText(text);
-          } else {
-            const ta = document.createElement('textarea');
-            ta.value = text;
-            document.body.appendChild(ta);
-            ta.select();
-            document.execCommand('copy');
-            document.body.removeChild(ta);
-          }
-          showToast('Sonuç özeti panoya kopyalandı!', '📋');
-        } catch (_) {
-          showToast('Kopyalama sırasında bir sorun oluştu.', '⚠️');
-        }
-      };
-
-      document.getElementById('printBtn').onclick = () => {
-        window.print();
-      };
+      autoSendBtn.onclick = () => sendResultToWebhook(true);
 
       document.getElementById('restartBtn').onclick = () => {
         resultView.classList.add('hidden');
@@ -1417,11 +1435,7 @@
       };
     }
 
-    // Restore last entered name if available
-    try {
-      const saved = localStorage.getItem('izim48_last_name');
-      if (saved) userNameInput.value = saved;
-    } catch (_) {}
+
   </script>
 </body>
 </html>
